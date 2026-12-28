@@ -11,11 +11,11 @@
     "Windows"
   ],
   "toolchain": [
-    "Go",
+    "Rust",
     "Lua",
     "Python 3"
   ],
-  "approach": "Reverse engineering and a cross-platform port: an independent game engine in Go, with an offline pipeline that turns your own copy of the CD into modern assets — PNG, WAV, JSON and Lua — and the game's 1999 logic translated from its pseudo-assembly into Lua, so the runtime opens no original game file.",
+  "approach": "Reverse engineering and a cross-platform port: an independent game engine in Rust, with an offline pipeline that turns your own copy of the CD into modern assets — PNG, WAV, JSON and Lua — and the game's 1999 logic translated from its pseudo-assembly into Lua, so the runtime opens no original game file.",
   "maintainers": [
     {
       "name": "vaskes",
@@ -23,7 +23,7 @@
     }
   ],
   "help": [
-    "The Go game engine",
+    "The Rust game engine",
     "Reverse engineering of the 1999 Windows data formats",
     "The asset pipeline (PNG, WAV, JSON, Lua)",
     "Documentation and guides"
@@ -31,9 +31,9 @@
   "tags": [
     "reverse-engineering",
     "Windows",
-    "Go",
+    "Rust",
     "Lua",
     "preservation"
   ],
-  "notes": "At the very start: milestone 1 (the independent Go engine) is not started; the asset pipeline, the decomposed and converted assets, the translated Lua logic and the port (milestones 2–11) are not started, and there is nothing to run yet — a build will appear as the milestones land. All the maintainer's computing resources are focused on vaskes/LOL and vaskes/LOL2 (the two earlier games of the series), so LOL3 is not being worked on right now; anyone who wants to contribute to LOL3 is very welcome. The same source is to run on Linux (the test environment and the only home of the data pipeline) and on Windows x64 (the player). No game data is in the repository: bring your own copy of the game. Engine stability is not a goal — a research artifact, released as-is."
+  "notes": "At the very start: milestone 1 (the independent Rust engine) is not started; the asset pipeline, the decomposed and converted assets, the translated Lua logic and the port (milestones 2–11) are not started, and there is nothing to run yet — a build will appear as the milestones land. All the maintainer's computing resources are focused on vaskes/LOL and vaskes/LOL2 (the two earlier games of the series), so LOL3 is not being worked on right now; anyone who wants to contribute to LOL3 is very welcome. The same source is to run on Linux (the test environment and the only home of the data pipeline) and on Windows x64 (the player). No game data is in the repository: bring your own copy of the game. Engine stability is not a goal — a research artifact, released as-is."
 }

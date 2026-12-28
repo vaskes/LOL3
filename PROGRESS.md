@@ -3,7 +3,7 @@
 Snapshot: **2026-12-28** (the repository was created; the engine has not started).
 Everything below is the project's own work; no game data is in this repository.
 
-**Now:** milestone 1 (the own game engine, independent implementation in Go) is
+**Now:** milestone 1 (the own game engine, independent implementation in Rust) is
 **not started** — 0%.  There is no code yet: the repository holds the README,
 the legal notice, this board, `.recomp.json` and the shared
 `AssetsImprovementPipelines/` directory.  The asset pipeline (milestone 2),
@@ -22,7 +22,7 @@ a piece of one, send a pull request.
 
 | # | Milestone | Status | Done | ETA | Confidence | What is left / basis |
 |---|---|---|---|---|---|---|
-| 1 | **Own game engine** (independent implementation in Go) | **not started** | **0%** | — | — | The whole engine: the independent Go implementation that runs the original data. No code yet |
+| 1 | **Own game engine** (independent implementation in Rust) | **not started** | **0%** | — | — | The whole engine: the independent Rust implementation that runs the original data. No code yet |
 | 2 | **Assets extraction and decomposition in the original file formats** | not started | 0% | — | — | All containers of the 1999 Windows release unpacked into per-asset files of the original formats |
 | 3 | **Engine runs on the decomposed assets** (ours) | not started | 0% | — | — | The engine switched from the original containers to the decomposed tree, byte-identical output |
 | 4 | **Assets conversion to modern file formats** | not started | 0% | — | — | PNG / WAV / JSON / Lua tree built from the decomposed assets |
