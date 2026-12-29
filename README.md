@@ -1,6 +1,6 @@
 # Lands of Lore III — reverse engineering and a port for Linux and Windows
 
-**An independent game engine in Rust for *Lands of Lore III* (Westwood Studios,
+**An independent game engine in C++ for *Lands of Lore III* (Westwood Studios,
 1999) and a data pipeline that turns your own copy of the CD into modern
 assets — PNG, WAV, JSON and Lua — the same source runs them on Linux and
 Windows.  The project is at the very start: the engine has not started yet,
@@ -43,7 +43,7 @@ What the project set out to do, what is done, and what is still ahead.
 
 | # | the milestone | status | progress |
 |---|---|---|---|
-| 1 | **Own game engine** (an independent implementation in Rust) | not started | — |
+| 1 | **Own game engine** (an independent implementation in C++) | not started | — |
 | 2 | **Assets extraction and decomposition in the original file formats** | not started | — |
 | 3 | **Engine runs on the decomposed assets** (ours) | not started | — |
 | 4 | **Assets conversion to modern file formats** | not started | — |
