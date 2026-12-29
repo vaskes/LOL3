@@ -18,7 +18,8 @@ play the original from your own copy of the game.
 
 **I want to develop.**  The repository is at the first milestone — the engine —
 and it has not started.  The source tree and the guides — overview, building,
-asset pipeline, gates, the graphics — will be added as the work lands.
+asset pipeline, gates, the graphics — will be added as the work lands.  Why the
+engine is in C++, and how the Glide renderer decides it: [Why C++](docs/WHY-CPP.md).
 
 **I want to contribute.**  All my computing resources are focused on
 [vaskes/LOL](https://github.com/vaskes/LOL) and
